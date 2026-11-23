@@ -19,6 +19,14 @@
     <meta property="og:image:alt" content="Eternalistic home page: Jeremy Caldwell, freelance Drupal front-end developer" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="/favicon.ico" sizes="any">
+    <!-- Google Analytics (GA4). Box Score reads visits and leads from this property. -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id={{ site.ga4 }}"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', '{{ site.ga4 }}');
+    </script>
     <link rel="preconnect" href="https://use.typekit.net" crossorigin>
     <link rel="stylesheet" href="https://use.typekit.net/{{ site.typekit }}.css">
     <link rel="stylesheet" media="all" href="/css/styles.css" />
