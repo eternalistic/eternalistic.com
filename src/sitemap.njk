@@ -3,12 +3,13 @@ permalink: /sitemap.xml
 eleventyExcludeFromCollections: true
 ---
 <?xml version="1.0" encoding="utf-8"?>
+{#- No <lastmod>: page.date is the build time on Netlify, so every URL
+    got the same stamp each deploy and Google learns to ignore it. #}
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   {%- for page in collections.all %}
     {%- if page.url and not page.data.eleventyExcludeFromCollections %}
     <url>
       <loc>{{ site.url }}{{ page.url }}</loc>
-      <lastmod>{{ page.date.toISOString() }}</lastmod>
     </url>
     {%- endif %}
   {%- endfor %}
